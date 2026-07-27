@@ -1,134 +1,113 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
-  <link rel="shortcut icon" type="image/png" href="./img/logo-bg.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>VlazyZx Bio Links</title>
+  <meta name="description" content="VlazyZx — Links, socials, and communities">
+  <meta property="og:title" content="VlazyZx">
+  <meta property="og:description" content="Links, socials, and communities">
+  <meta property="og:image" content="./img/logo-bg.png">
+  <meta property="og:type" content="website">
+  <title>VlazyZx</title>
+  <link rel="icon" type="image/png" href="./img/logo-bg.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <script src="https://unpkg.com/@phosphor-icons/web" defer></script>
 </head>
 <body>
-  
-  <!-- Theme Toggle Button -->
-  <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
-    <i class="ph ph-moon"></i>
+
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+    <i class="ph ph-sun" aria-hidden="true"></i>
   </button>
 
-  <!-- Background Animation Text -->
-  <span class="bg-text-animation">Halllo</span>
-  
-  <!-- Profile Section -->
-  <section class="profile-section">
-    <img class="my-photo" src="img/logo-bg.png" alt="VlazyZx logo">
-    <h1>VlazyZx</h1>
-    <p>Muhammad Ikhsan Irliansyah</p>
-    <p>Link Bio Sosial Media</p>
-  </section>
-  
-  <!-- Social Media -->
-  <nav class="sosmed">
-    <a href="https://www.tiktok.com/@vlazyzx" target="_blank" title="TikTok">
-      <i class="ph ph-tiktok-logo"></i>
-    </a>
-    <a href="https://www.instagram.com/ikhsan_irliansyah03" target="_blank" title="Instagram Personal">
-      <i class="ph ph-instagram-logo"></i>
-    </a>
-    <a href="https://www.instagram.com/vlazyzx" target="_blank" title="Instagram VlazyZx">
-      <i class="ph ph-instagram-logo"></i>
-    </a>
-    <a href="https://github.com/vlazyzx" target="_blank" title="GitHub">
-      <i class="ph ph-github-logo"></i>
-    </a>
-  </nav>
-  
-  <!-- Link List -->
-  <ul class="links">
-    <li style="--delay: 1">
-      <div class="link-card" data-url="https://discord.gg/EG2nX6rPrc">
-        <div class="link-icon">
-          <i class="ph-fill ph-discord-logo"></i>
-        </div>
-        <div class="link-content">
-          <p class="link-text">Discord Vionnix Community</p>
-          <small class="link-description">Join our gaming community</small>
-        </div>
-        <div class="link-action">
-          <i class="ph-fill ph-copy"></i>
-        </div>
-      </div>
-    </li>
-    
-    <li style="--delay: 2">
-      <div class="link-card" data-url="https://discord.gg/b5yUASrt48">
-        <div class="link-icon">
-          <i class="ph-fill ph-game-controller"></i>
-        </div>
-        <div class="link-content">
-          <p class="link-text">Discord UranusNetwork</p>
-          <small class="link-description">Minecraft Server Community</small>
-        </div>
-        <div class="link-action">
-          <i class="ph-fill ph-copy"></i>
-        </div>
-      </div>
-    </li>
-    
-    <li style="--delay: 3">
-      <div class="link-card" data-url="https://www.roblox.com/users/3578499811/profile" data-open="true">
-        <div class="link-icon">
-          <i class="ph-fill ph-cube"></i>
-        </div>
-        <div class="link-content">
-          <p class="link-text">Roblox Profile</p>
-          <small class="link-description">Check out my Roblox games</small>
-        </div>
-        <div class="link-action">
-          <i class="ph-fill ph-arrow-square-out"></i>
-        </div>
-      </div>
-    </li>
-    
-    <li style="--delay: 4">
-      <div class="link-card" data-url="https://www.instagram.com/vlazyzx" data-open="true">
-        <div class="link-icon">
-          <i class="ph-fill ph-instagram-logo"></i>
-        </div>
-        <div class="link-content">
-          <p class="link-text">Instagram @vlazyzx</p>
-          <small class="link-description">Follow My Instagram</small>
-        </div>
-        <div class="link-action">
-          <i class="ph-fill ph-arrow-square-out"></i>
-        </div>
-      </div>
-    </li>
-    
-    <li style="--delay: 5">
-      <div class="link-card" data-url="https://www.tiktok.com/@vlazyzx?is_from_webapp=1&sender_device=pc" data-open="true">
-        <div class="link-icon">
-          <i class="ph-fill ph-user"></i>
-        </div>
-        <div class="link-content">
-          <p class="link-text">Tiktok</p>
-          <small class="link-description">@vlazyzx</small>
-        </div>
-        <div class="link-action">
-          <i class="ph-fill ph-arrow-square-out"></i>
-        </div>
-      </div>
-    </li>
-  </ul>
-  
-  <!-- Footer -->
-  <footer class="copyright">
-    <p>Created by VlazyZx</p>
-    <small>&copy; 2025 All rights reserved</small>
-  </footer>
-  
-  <!-- Toast Notification -->
-  <div id="toast"></div>
-  
+  <main class="container">
+
+    <section class="profile">
+      <img class="profile-avatar" src="img/logo-bg.png" alt="VlazyZx" width="96" height="96">
+      <h1 class="profile-name">VlazyZx</h1>
+      <p class="profile-handle">Muhammad Ikhsan Irliansyah</p>
+      <p class="profile-bio">Link Bio Sosial Media</p>
+    </section>
+
+    <nav class="socials" aria-label="Social media links">
+      <a href="https://www.tiktok.com/@vlazyzx" target="_blank" rel="noopener noreferrer" aria-label="TikTok @vlazyzx">
+        <i class="ph ph-tiktok-logo" aria-hidden="true"></i>
+      </a>
+      <a href="https://www.instagram.com/ikhsan_irliansyah03" target="_blank" rel="noopener noreferrer" aria-label="Instagram personal">
+        <i class="ph ph-instagram-logo" aria-hidden="true"></i>
+      </a>
+      <a href="https://www.instagram.com/vlazyzx" target="_blank" rel="noopener noreferrer" aria-label="Instagram @vlazyzx">
+        <i class="ph ph-instagram-logo" aria-hidden="true"></i>
+      </a>
+      <a href="https://github.com/vlazyzx" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <i class="ph ph-github-logo" aria-hidden="true"></i>
+      </a>
+    </nav>
+
+    <ul class="links" role="list">
+      <li style="--i:0">
+        <button class="link-card" data-url="https://discord.gg/EG2nX6rPrc" data-action="copy">
+          <span class="link-icon"><i class="ph-fill ph-discord-logo" aria-hidden="true"></i></span>
+          <span class="link-body">
+            <span class="link-name">Discord Vionnix Community</span>
+            <span class="link-sub">Join our gaming community</span>
+          </span>
+          <span class="link-cta" aria-hidden="true"><i class="ph ph-copy"></i></span>
+        </button>
+      </li>
+      <li style="--i:1">
+        <button class="link-card" data-url="https://discord.gg/b5yUASrt48" data-action="copy">
+          <span class="link-icon"><i class="ph-fill ph-game-controller" aria-hidden="true"></i></span>
+          <span class="link-body">
+            <span class="link-name">Discord UranusNetwork</span>
+            <span class="link-sub">Minecraft Server Community</span>
+          </span>
+          <span class="link-cta" aria-hidden="true"><i class="ph ph-copy"></i></span>
+        </button>
+      </li>
+      <li style="--i:2">
+        <button class="link-card" data-url="https://www.roblox.com/users/3578499811/profile" data-action="open">
+          <span class="link-icon"><i class="ph-fill ph-cube" aria-hidden="true"></i></span>
+          <span class="link-body">
+            <span class="link-name">Roblox Profile</span>
+            <span class="link-sub">Check out my Roblox games</span>
+          </span>
+          <span class="link-cta" aria-hidden="true"><i class="ph ph-arrow-square-out"></i></span>
+        </button>
+      </li>
+      <li style="--i:3">
+        <button class="link-card" data-url="https://www.instagram.com/vlazyzx" data-action="open">
+          <span class="link-icon"><i class="ph-fill ph-instagram-logo" aria-hidden="true"></i></span>
+          <span class="link-body">
+            <span class="link-name">Instagram @vlazyzx</span>
+            <span class="link-sub">Follow my Instagram</span>
+          </span>
+          <span class="link-cta" aria-hidden="true"><i class="ph ph-arrow-square-out"></i></span>
+        </button>
+      </li>
+      <li style="--i:4">
+        <button class="link-card" data-url="https://www.tiktok.com/@vlazyzx?is_from_webapp=1&sender_device=pc" data-action="open">
+          <span class="link-icon"><i class="ph-fill ph-tiktok-logo" aria-hidden="true"></i></span>
+          <span class="link-body">
+            <span class="link-name">TikTok @vlazyzx</span>
+            <span class="link-sub">Follow my TikTok</span>
+          </span>
+          <span class="link-cta" aria-hidden="true"><i class="ph ph-arrow-square-out"></i></span>
+        </button>
+      </li>
+    </ul>
+
+    <footer class="footer">
+      <p>Created by VlazyZx</p>
+      <small>&copy; 2025 All rights reserved</small>
+    </footer>
+
+  </main>
+
+  <div id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
   <script src="script.js"></script>
 </body>
 </html>
